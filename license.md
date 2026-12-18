@@ -198,4 +198,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Escape from Tarkov · Updated 2026-12-17 · Shared under the MIT License*
+*Escape from Tarkov · Updated 2026-12-18 · Shared under the MIT License*
